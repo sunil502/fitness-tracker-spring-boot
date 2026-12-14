@@ -66,7 +66,7 @@ fitness-tracker-spring-boot/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fitness-tracker-spring-boot.git
+git clone https://github.com/sunil502/fitness-tracker-spring-boot.git
 ```
 
 ### 2. Navigate to Project Directory
