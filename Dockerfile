@@ -1,7 +1,3 @@
-#FROM ubuntu:latest
-#LABEL authors="Sunil"
-#
-#ENTRYPOINT ["top", "-b"]
 
 FROM eclipse-temurin:25-jre
 WORKDIR /app
